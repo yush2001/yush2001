@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I’m Aayushi 👋  
 
-<!--
-**yush2001/yush2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of **actuarial science and analytics** — so yes, I genuinely love numbers… and I have two career paths to prove it.
 
-Here are some ideas to get you started:
+With 3+ years in actuarial consulting and a Master’s in Business Analytics, I specialize in turning complex data into clear, decision-ready insights. I enjoy solving problems that involve uncertainty, patterns, and prediction — basically anything where numbers tell a story.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 What I Do  
+
+- 📊 Risk analysis & statistical modeling  
+- 🗃️ SQL querying & data optimization  
+- 🐍 Exploratory data analysis in Python  
+- 🤖 Machine learning (classification & forecasting)  
+- 📈 Dashboarding & business reporting  
+
+> I don’t just build models — I build clarity.
+
+---
+
+## 🛠️ Tools  
+
+**Languages:**  
+`SQL` • `Python`  
+
+**Analytics & ML:**  
+`pandas` • `scikit-learn`  
+
+**Visualization:**  
+`Tableau` • `Looker Studio`  
+
+**Databases:**  
+`PostgreSQL` • `MySQL` • `Google BigQuery`  
+
+**Other:**  
+`Excel (Advanced)` • `Google Sheets`
+
+---
+
+## 📚 Projects  
+
+A growing portfolio of:
+- Machine learning models  
+- Analytics case studies  
+- Data-driven business solutions  
+
+More coming soon 🚀  
+
+---
+
+## 🤝 Connect  
+
+Let’s talk data, risk, AI, or anything numbers-related.  
+
+[[LinkedIn](https://www.linkedin.com/in/aayushi-bakhai/)](#)
